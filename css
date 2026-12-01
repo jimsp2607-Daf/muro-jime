@@ -1,0 +1,69 @@
+<!DOCTYPE html>
+<html lang="es">
+<head>
+  <meta charset="UTF-8">
+  <title>Muro del grupo</title>
+  <style>
+    body {
+      font-family: Arial, sans-serif;
+      background-color: #f0f2f5;
+      max-width: 500px;
+      margin: 30px auto;
+      padding: 0 15px;
+    }
+
+    h1 {
+      color: #1877f2;
+      text-align: center;
+    }
+
+    p {
+      text-align: center;
+      color: #555;
+    }
+
+    ul {
+      list-style: none;
+      padding: 0;
+    }
+
+    li {
+      background-color: white;
+      padding: 12px 15px;
+      margin-bottom: 10px;
+      border-radius: 10px;
+      box-shadow: 0 1px 3px rgba(0, 0, 0, 0.2);
+    }
+
+    li b {
+      color: #1877f2;
+    }
+
+    button {
+      display: block;
+      width: 100%;
+      padding: 12px;
+      background-color: #77c8e0;
+      color: gree;
+      border: none;
+      border-radius: 8px;
+      font-size: 16px;
+      cursor: pointer;
+    }
+
+    button:hover {
+      background-color: #ba2cfcd5;
+    }
+  </style>
+</head>
+<body>
+  <h1>Muro del grupo</h1>
+  <p>Recados de la clase</p>
+  <ul>
+    <li><b>Ana:</b> ¿Qué hicieron hoy?</li>
+    <li><b>Luis:</b> ¿Qué vamos comer?</li>
+    <li><b>Jime:</b> Ahora sí, que se hace...</li>
+  </ul>
+  <button>Publicar recado</button>
+</body>
+</html>
